@@ -1,4 +1,4 @@
-Welcome to the mustafakamiltv wiki!
+![](http://mustafakamil.tv)Welcome to the mustafakamiltv wiki!
 This is the official Wiki Page about MustafaKamil.tv !
 About MustafaKamil.tv : 
 It's a Self Hosted Website Created By Mustafa Kamil , it shares all what People are interesting in! Like Music, News, Celebrities, Photos, Life and Much More.
